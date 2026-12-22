@@ -26,6 +26,15 @@ A Docker Compose logging lab using RabbitMQ, Vector, Elasticsearch, and Kibana t
 | [Flask CI/CD + Kubernetes](https://github.com/erfanbehzadi/flask-cicd-k8s-monitoring) | GitLab CI/CD, Docker image builds, Kubernetes manifests, application tests, and monitoring configuration. | ![CI](https://github.com/erfanbehzadi/flask-cicd-k8s-monitoring/actions/workflows/ci.yml/badge.svg?branch=main) |
 | [Jenkins CI/CD Pipeline](https://github.com/erfanbehzadi/devops-project) | Maven build, automated tests, SonarQube analysis, and Nexus artifact publishing. | ![CI](https://github.com/erfanbehzadi/devops-project/actions/workflows/ci.yml/badge.svg?branch=main) |
 
+## Reference material
+
+| Repository | Content |
+|---|---|
+| [Nginx Handbook](https://github.com/erfanbehzadi/Nginx-Handbook) | A Persian-language guide covering Nginx fundamentals, reverse proxy, TLS, logging, Docker, and practical DevOps scenarios. |
+| [Linux Cheat Sheet](https://github.com/erfanbehzadi/linux-cheat-sheet) | A command reference for Linux administration and troubleshooting. |
+| [MongoDB Cheat Sheet](https://github.com/erfanbehzadi/mongodb-cheat-sheet) | A quick reference for MongoDB database, query, index, and aggregation commands. |
+| [HTTP Status Code Guide](https://github.com/erfanbehzadi/HTTP-Status-Code-Guide) | A categorized reference for HTTP response status codes. |
+
 ## Technologies
 
 **Infrastructure:** Linux · Docker · Kubernetes · Nginx · Keepalived
