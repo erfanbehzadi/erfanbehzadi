@@ -1,52 +1,62 @@
-Projects, experiments, and technical notes focused on Linux infrastructure, automation, container platforms, CI/CD, reverse proxies, monitoring, and centralized logging.
+# Erfan Behzadi
 
-## Featured projects
+<p align="center">
+  <strong>Junior DevOps Engineer</strong><br />
+  Linux Infrastructure · CI/CD · Containers · Monitoring
+</p>
 
-### [Centralized Nginx Reverse Proxy](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy)
-A configurable Nginx gateway for multiple internal services, with hostname-based routing, centralized TLS termination, a 20-service lab, a Python inventory validator and configuration generator, and automated validation.
-
-![CI](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy/actions/workflows/validate.yml/badge.svg?branch=main)
-
-### [Zabbix + Grafana Infrastructure Monitoring](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring)
-A monitoring lab with a 30-host sample inventory, Linux infrastructure checks, official Zabbix application templates, and provisioned Grafana dashboards.
-
-![CI](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring/actions/workflows/ci.yml/badge.svg?branch=main)
-
-### [LogFlow — Centralized Logging Pipeline](https://github.com/erfanbehzadi/LogFlow)
-A Docker Compose logging lab using RabbitMQ, Vector, Elasticsearch, and Kibana to demonstrate event ingestion, parsing, validation, indexing, and dead-letter routing.
-
-![CI](https://github.com/erfanbehzadi/LogFlow/actions/workflows/ci.yml/badge.svg?branch=main)
-
-## More projects
-
-| Project | Focus | CI |
-|---|---|---|
-| [High Availability Web Infrastructure](https://github.com/erfanbehzadi/High-Availability-Web-Infrastructure-with-Docker-Nginx-Keepalived) | Active/passive failover using Docker, Nginx, Keepalived, and VRRP. | ![CI](https://github.com/erfanbehzadi/High-Availability-Web-Infrastructure-with-Docker-Nginx-Keepalived/actions/workflows/ci.yml/badge.svg?branch=main) |
-| [Docker Observability Stack](https://github.com/erfanbehzadi/monitoring-stack-project) | Linux and container metrics, dashboards, Docker management, and log inspection. | ![CI](https://github.com/erfanbehzadi/monitoring-stack-project/actions/workflows/ci.yml/badge.svg?branch=main) |
-| [Flask CI/CD + Kubernetes](https://github.com/erfanbehzadi/flask-cicd-k8s-monitoring) | GitLab CI/CD, Docker image builds, Kubernetes manifests, application tests, and monitoring configuration. | ![CI](https://github.com/erfanbehzadi/flask-cicd-k8s-monitoring/actions/workflows/ci.yml/badge.svg?branch=main) |
-| [Jenkins CI/CD Pipeline](https://github.com/erfanbehzadi/devops-project) | Maven build, automated tests, SonarQube analysis, and Nexus artifact publishing. | ![CI](https://github.com/erfanbehzadi/devops-project/actions/workflows/ci.yml/badge.svg?branch=main) |
-
-## Reference material
-
-| Repository | Content |
-|---|---|
-| [Nginx Handbook](https://github.com/erfanbehzadi/Nginx-Handbook) | A Persian-language guide covering Nginx fundamentals, reverse proxy, TLS, logging, Docker, and practical DevOps scenarios. |
-| [Linux Cheat Sheet](https://github.com/erfanbehzadi/linux-cheat-sheet) | A command reference for Linux administration and troubleshooting. |
-| [MongoDB Cheat Sheet](https://github.com/erfanbehzadi/mongodb-cheat-sheet) | A quick reference for MongoDB database, query, index, and aggregation commands. |
-| [HTTP Status Code Guide](https://github.com/erfanbehzadi/HTTP-Status-Code-Guide) | A categorized reference for HTTP response status codes. |
-
-## Technologies
-
-**Infrastructure:** Linux · Docker · Kubernetes · Nginx · Keepalived
-
-**CI/CD and artifacts:** GitLab CI · Jenkins · Maven · Nexus · SonarQube
-
-**Monitoring and logging:** Zabbix · Prometheus · Grafana · Elasticsearch · Kibana · Vector · RabbitMQ
-
-## Repository notes
-
-These repositories include hands-on labs and demonstrations. Each project README describes its setup, validation scope, assumptions, and limitations. Lab configurations and synthetic examples should not be treated as production deployment instructions unless the project explicitly says so.
+<p align="center">
+  I build reproducible infrastructure labs and automation projects around Linux systems, delivery pipelines, reverse proxies, observability, and centralized logging.
+</p>
 
 ---
 
-[Browse all repositories](https://github.com/erfanbehzadi?tab=repositories)
+## Featured projects
+
+These are the three projects I am actively using to explore practical infrastructure problems and document repeatable solutions.
+
+| Project | What it demonstrates |
+|---|---|
+| [Centralized Nginx Reverse Proxy](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy) | A 20-service gateway lab with hostname-based routing, centralized TLS, validated inventory, and generated Nginx configuration. |
+| [Zabbix + Grafana Infrastructure Monitoring](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring) | A 30-host monitoring lab with Linux baselines, official Zabbix application templates, and provisioned Grafana dashboards. |
+| [LogFlow — Centralized Logging Pipeline](https://github.com/erfanbehzadi/LogFlow) | An event pipeline using RabbitMQ, Vector, Elasticsearch, and Kibana, including validation and dead-letter routing. |
+
+## More infrastructure projects
+
+| Project | Focus |
+|---|---|
+| [High Availability Web Infrastructure](https://github.com/erfanbehzadi/High-Availability-Web-Infrastructure-with-Docker-Nginx-Keepalived) | Active/passive failover with Docker, Nginx, Keepalived, and VRRP. |
+| [Docker Observability Stack](https://github.com/erfanbehzadi/monitoring-stack-project) | Linux and container metrics with Prometheus and Grafana, plus Docker management and log inspection. |
+| [Flask CI/CD + Kubernetes](https://github.com/erfanbehzadi/flask-cicd-k8s-monitoring) | GitLab CI/CD, Docker image delivery, Kubernetes manifests, tests, and monitoring configuration. |
+| [Jenkins CI/CD Pipeline](https://github.com/erfanbehzadi/devops-project) | Maven build and tests, SonarQube analysis, and Nexus artifact publishing through Jenkins. |
+
+## Technical focus
+
+**Linux and infrastructure:** Linux administration, networking fundamentals, Nginx, Keepalived
+
+**CI/CD and containers:** GitLab CI/CD, Jenkins, Docker, Docker Compose, Nexus, Maven
+
+**Monitoring and logging:** Zabbix, Prometheus, Grafana, Elasticsearch, Kibana, Vector, RabbitMQ
+
+**Platforms and databases:** Kubernetes, PostgreSQL, MongoDB, MySQL
+
+I distinguish between tools used in hands-on labs and tools used in my day-to-day work. Each repository documents its own setup, validation scope, assumptions, and limitations.
+
+## Notes and references
+
+- [Nginx Handbook](https://github.com/erfanbehzadi/Nginx-Handbook) — Persian-language learning guide covering Nginx fundamentals and practical scenarios.
+- [Linux Cheat Sheet](https://github.com/erfanbehzadi/linux-cheat-sheet) — Linux administration and troubleshooting command reference.
+- [MongoDB Cheat Sheet](https://github.com/erfanbehzadi/mongodb-cheat-sheet) — MongoDB operations, queries, indexes, and aggregation.
+- [HTTP Status Code Guide](https://github.com/erfanbehzadi/HTTP-Status-Code-Guide) — Categorized HTTP response status reference.
+
+## Collaboration
+
+Issues, reproducible bug reports, documentation improvements, and focused pull requests are welcome. Please include the environment, exact steps to reproduce, and expected versus actual behavior when reporting a problem.
+
+- [Browse all repositories](https://github.com/erfanbehzadi?tab=repositories)
+- [Contribution guidelines](https://github.com/erfanbehzadi/.github/blob/main/CONTRIBUTING.md)
+- [Support guidelines](https://github.com/erfanbehzadi/.github/blob/main/SUPPORT.md)
+
+---
+
+<sub>These repositories are hands-on labs and technical notes. Synthetic inventories and local credentials are for demonstration only; follow each project's security notes before adapting it to another environment.</sub>
