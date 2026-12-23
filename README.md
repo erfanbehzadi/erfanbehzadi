@@ -44,7 +44,7 @@ I distinguish between tools used in hands-on labs and tools used in my day-to-da
 
 ## Notes and references
 
-- [Nginx Handbook](https://github.com/erfanbehzadi/Nginx-Handbook) — Persian-language learning guide covering Nginx fundamentals and practical scenarios.
+- [Nginx Handbook](https://github.com/erfanbehzadi/Nginx-Handbook) — Persian-language learning guide with an [English index](https://github.com/erfanbehzadi/Nginx-Handbook/blob/main/README.en.md), covering Nginx fundamentals and practical scenarios.
 - [Linux Cheat Sheet](https://github.com/erfanbehzadi/linux-cheat-sheet) — Linux administration and troubleshooting command reference.
 - [MongoDB Cheat Sheet](https://github.com/erfanbehzadi/mongodb-cheat-sheet) — MongoDB operations, queries, indexes, and aggregation.
 - [HTTP Status Code Guide](https://github.com/erfanbehzadi/HTTP-Status-Code-Guide) — Categorized HTTP response status reference.
