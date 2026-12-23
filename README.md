@@ -1,7 +1,6 @@
 # Erfan Behzadi
 
 <p align="center">
-  <strong>Junior DevOps Engineer</strong><br />
   Linux Infrastructure · CI/CD · Containers · Monitoring
 </p>
 
