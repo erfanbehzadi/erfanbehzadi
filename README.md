@@ -12,13 +12,13 @@
 
 ## Featured projects
 
-These are the three projects I am actively using to explore practical infrastructure problems and document repeatable solutions.
+These projects explore practical infrastructure problems through reproducible labs, implementation notes, and automated validation.
 
-| Project | What it demonstrates |
-|---|---|
-| [Centralized Nginx Reverse Proxy](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy) | A 20-service gateway lab with hostname-based routing, centralized TLS, validated inventory, and generated Nginx configuration. |
-| [Zabbix + Grafana Infrastructure Monitoring](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring) | A 30-host monitoring lab with Linux baselines, official Zabbix application templates, and provisioned Grafana dashboards. |
-| [LogFlow — Centralized Logging Pipeline](https://github.com/erfanbehzadi/LogFlow) | An event pipeline using RabbitMQ, Vector, Elasticsearch, and Kibana, including validation and dead-letter routing. |
+| Project | What it demonstrates | Automated checks |
+|---|---|---|
+| [Centralized Nginx Reverse Proxy](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy) | A 20-service gateway lab with hostname-based routing, centralized TLS, validated inventory, and generated Nginx configuration. | [![CI](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/erfanbehzadi/centralized-nginx-reverse-proxy/actions/workflows/validate.yml) |
+| [Zabbix + Grafana Infrastructure Monitoring](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring) | A 30-host monitoring lab with Linux baselines, official Zabbix application templates, and provisioned Grafana dashboards. | [![CI](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erfanbehzadi/zabbix-grafana-infrastructure-monitoring/actions/workflows/ci.yml) |
+| [LogFlow — Centralized Logging Pipeline](https://github.com/erfanbehzadi/LogFlow) | An event pipeline using RabbitMQ, Vector, Elasticsearch, and Kibana, including validation and dead-letter routing. | [![CI](https://github.com/erfanbehzadi/LogFlow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erfanbehzadi/LogFlow/actions/workflows/ci.yml) |
 
 ## More infrastructure projects
 
